@@ -100,6 +100,6 @@ uv run python scripts/plot_rd.py
 * J. Ballé, D. Minnen, S. Singh, S. J. Hwang, N. Johnston, *Variational image compression with a scale hyperprior*, ICLR 2018.
 * D. Minnen, J. Ballé, G. Toderici, *Joint autoregressive and hierarchical priors for learned image compression*, NeurIPS 2018.
 * C. Wang, Z. Liang, K. Niu, P. Zhang, *A Theoretical Framework for Rate-Distortion Limits in Learned Image Compression*, arXiv 2601.09254, 2026.
-* R. C. Gonzalez, R. E. Woods, *Digital Image Processing*, 4th ed., §7 (wavelets), §8.9 (block transform coding), §8.11 (wavelet coding).
-* T. M. Cover, J. A. Thomas, *Elements of Information Theory*, 2nd ed., §10.3 (reverse water-filling).
+* R. C. Gonzalez, R. E. Woods, *Digital Image Processing*, 4th ed., 7 (wavelets), 8.9 (block transform coding), 8.11 (wavelet coding).
+* T. M. Cover, J. A. Thomas, *Elements of Information Theory*, 2nd ed., 10.3 (reverse water-filling).
 * G. Bjøntegaard, *Calculation of average PSNR differences between RD-curves*, VCEG-M33, 2001.
