@@ -1,4 +1,4 @@
-# rd-gap: where do image codecs lose bits?
+# Rate Distortion Limits on Image Compression
 
 A study of the gap between practical image codecs and rate–distortion theory.
 It starts from classical transform coding written from scratch (DCT, CDF 9/7
