@@ -33,7 +33,7 @@ truncation. Later steps measure these one at a time.
 
 ## Roadmap
 
-1. ✅ **Classical baseline.** YCbCr → 8×8 DCT or CDF 9/7 (lifting) → uniform
+1. **Classical baseline.** YCbCr → 8×8 DCT or CDF 9/7 (lifting) → uniform
    quantiser → context-adaptive binary range coder. Rates come from real
    bitstream sizes, header included.
 2. **Theoretical bound for classical coefficients.** Reverse water-filling over
